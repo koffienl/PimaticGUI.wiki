@@ -23,3 +23,18 @@ var config =
 	"pimatic_cookies": false
 }
 ```
+
+# Device_RoomTemp
+Put in the Pimatic device ID of the device that is having the temperature of the room you are monitoring
+
+# Device_Thermostat
+Put in the Pimatic device ID of your thermostat
+
+# Device_Heat
+Put in the Pimatic device ID of the device that is used for turning the heat on or off
+
+# calendar
+Can be ```true``` or ```false``` more information in chapter ()
+
+# Nest_Setpoint_var
+Name of the variable you created in chapter [Preparing Pimatic](https://github.com/koffienl/PimaticGUI/wiki/Preparing-Pimatic)

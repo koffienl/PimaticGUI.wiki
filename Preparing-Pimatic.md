@@ -2,7 +2,7 @@ Before you can use PimaticGUI you will have to make some (onetime) adjustments t
 Write down all the needed information on a note so you can use them in the next chapter (..).
 Note: Names of new rules, devices and variables are not mandatory, just keep in mind to use your own name everywhere in this guide.
 
-# Find information inf Pimatic
+# Find information in Pimatic
 - Find the ID of your thermostat device
 - Find the ID of you heating device
 - Optional: create a admin user for the PimaticGUI

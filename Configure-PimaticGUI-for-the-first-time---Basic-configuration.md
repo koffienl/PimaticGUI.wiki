@@ -1,6 +1,5 @@
 After installing PimaticGUI, you have to make some configruations to let it work and communicate with Pimatic. Edit the file js/config.js with your favorite text editor.
 
-# Basic configuration
 First you have to edit some values in the ```var config=``` section. A default installation will have the following values:
 ```
 var config =

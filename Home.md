@@ -14,10 +14,12 @@ Just like the normal pages, subpages can have total different buttons and variab
 - Credentials for a a Pimatic connection
 - Webserver
 - Little technical knowledge of HTML and Pimatic
+- A few extra devices and rules in Pimatic
 
 # Features
 - Multiple pages
 - Parent pages with 2 child pages, based on state of a switch
+- Control and display heating and setpoint values
 - Build in Nest clone
 - Build in Log console
 - Basic ICS calendar file support

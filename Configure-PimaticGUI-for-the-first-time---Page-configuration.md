@@ -101,3 +101,7 @@ Load addiotional CSS file when displaying this page.
 
 # onShow
 Advanced use only! You can define a JS function to run when the user selects this page.
+
+# Creating a Parent with Child pages
+When you want to have a parent with child's you need a device (switch) to control which child to display (see https://github.com/koffienl/PimaticGUI/wiki/Preparing-Pimatic). For each child you can configure the ```bgcolor``` or ```bgimage```
+Childnames are case sensitive. The HTML part has to have the same name to work.

@@ -1,0 +1,3 @@
+Installing PimaticGUI is quite simple. Download the files from the repo, unzip (if needed) and place them on the webserver.
+You can choose the create a total new document root, or place it as a subfolder in a existing document root. The choice is yours.
+After placing the files on your webserver you can continue edit the config for the first time. No other special actions are required on the webserver.

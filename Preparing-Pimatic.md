@@ -8,9 +8,9 @@ Note: Names of new rules, devices and variables are not mandatory, just keep in 
 # Create new device for controlling the setpoint of thermostat
 - Name: ```Change Setpoint```
 - Class: ButtonsDevice
-- Buttons:
-    - Name: ```setpoint-plus```
-    - Name: ```setpoint-min```
+* Buttons:
+    * Name: ```setpoint-plus```
+    * Name: ```setpoint-min```
 
 # Create new variable for getting new setpoint from PimaticGUI
 - Name: setpoint

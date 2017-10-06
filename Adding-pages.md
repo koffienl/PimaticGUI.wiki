@@ -1,7 +1,7 @@
 To add a new page you have to edit 2 files. First the ```config.js``` and second the ```index.html```.
 
-#config.js
+# ```config.js```
 ..
 
-# index.html
+# ```index.html```
 <!-- START ADDING PAGES HERE -->

@@ -4,4 +4,4 @@ To add a new page you have to edit 2 files. First the ```config.js``` and second
 ..
 
 # ```index.html```
-<!-- START ADDING PAGES HERE -->
+Look for the section ```<!-- START ADDING PAGES HERE -->```

@@ -142,6 +142,7 @@ When heating is on, a flame is displayed in the ring.
 # Log
 This is a buildin page. It simmply show all the information the websocket receives from pimatic. Just a gimmick.
 
+---
 Apart from some specific Parent/Child settings, you can use the following paramters for creating pages:
 
 # name

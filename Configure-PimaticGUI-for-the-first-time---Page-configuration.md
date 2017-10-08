@@ -1,6 +1,72 @@
 When you have done the basic configuration, you can edit the pages ans subpages. Edit the file js/config.js with your favorite text editor.
 A default installation will have the following values:
+
 ```
+var tabs = 
+[
+	{
+		"name": "Metro",
+		"default": true,
+		"disabled": false,
+		"bgcolor": "#091A46",
+		"css": "css/metro-bootstrap.css",
+		"hasSubPages": false
+	},
+	{
+		"name": "Child1", 
+		"default": false,
+		"disabled": false,
+		"hasSubPages": false,
+		"bgimage": "images/42.jpg"
+	},
+	{
+		"name": "Child2", 
+		"default": false,
+		"disabled": false,
+		"hasSubPages": false,
+		"bgimage": "images/46.jpg"
+	},
+	{
+		"name": "Nest",
+		"default": false,
+		"disabled": false,
+		"bgcolor": "#000000",
+		"hasSubPages": false,
+		"onShow": "nestbgcolor"
+	},
+	{
+		"name": "Log",
+		"default": false,
+		"disabled": false,
+		"bgcolor": "black",
+		"hasSubPages": false
+	}
+];
+
+```
+
+As you can see, there are 5 pages defined: ```Metro```, ```Child1```, ```Child2```, ```Nest``` and ```Log```. You can edit these names and settings to your own situation, this is just something to get you started with.
+
+# Child1
+A sample page with different type of devices to the possibility's of PimaticGUI
+
+# Child2
+Slightly changed version of ```Child2```, again to show that is possible.
+
+# Metro
+This page is a demo to show you can use a optional CSS file to get a total other look. When displaying the ```Metro```page it will load the CSS. The CSS file is based on project http://talkslab.github.io/metro-bootstrap/components.html
+
+# Nest
+This is a buildin page. When your configuration is setup correct, you can see the current room temperature and setpoint in a 'nest clone' like page. The ring slider is used to change the current setpoint.
+When heating is on, a flame is displayed in the ring.
+
+# Log
+This is a buildin page. It simmply show all the information the websocket receives from pimatic. Just a gimmick.
+
+```
+
+In the ```js``` folder is a second config file called ```config-with-parent.js``` this file contains a sample on how to use Parent and Child pages. If you want to use this, please copy the contents into ```config.js```.
+Caution : you *must* configure a working device in the ```SubPagesConfig````!
 var tabs = 
 [
 	{

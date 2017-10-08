@@ -2,14 +2,14 @@ To add a new page you have to edit 2 files. First the ```config.js``` and second
 
 # ```config.js```
 Look for the variable called ```tabs``` in this file. Take a close look on how this variable is build.
-For this example we will build a new page called 'Home' with a white background color, no addiotional CSS, no subpages and set it as default:
+For this example we will build a new page called 'Home' with a orange background color, no addiotional CSS, no subpages and set it as default:
 
 ```
 	{	
 		"name": "Home",
 		"default": true,
 		"disabled": false,
-		"bgcolor": "white",
+		"bgcolor": "orange",
 		"hasSubPages": false
 	}
 ```
@@ -68,3 +68,9 @@ Look for the section ```<!-- START ADDING PAGES HERE -->``` and add the followin
 			</div>
 		</div>
 ```
+
+Save the changes and refresh your PimaticGUI.
+You should see something like this:
+![](https://github.com/koffienl/PimaticGUI/raw/master/img/pimatic-gui-homes.PNG "")
+
+Now you can start adding buttons, timers, device information, contact/presence information or a calendar.

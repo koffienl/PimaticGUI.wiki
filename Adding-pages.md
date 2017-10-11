@@ -71,6 +71,6 @@ Look for the section ```<!-- START ADDING PAGES HERE -->``` and add the followin
 
 Save the changes and refresh your PimaticGUI.
 You should see something like this:
-![](https://github.com/koffienl/PimaticGUI/raw/master/img/pimatic-gui-home.PNG "")
+![](https://github.com/koffienl/PimaticGUI/raw/master/screenshots/pimatic-gui-home.PNG "")
 
 Now you can start adding buttons, timers, device information, contact/presence information or a calendar.
